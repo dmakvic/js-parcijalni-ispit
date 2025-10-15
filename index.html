@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <title>iTunes Pretraga</title>
+</head>
+<body>
+
+    <h1>Pretraga iTunes Pjesama</h1>
+    <input type="text" id="searchInput" placeholder="Upišite naziv pjesme ili umjetnika..." />
+
+    <div id="loader" style="display: none;">Učitavanje...</div>
+
+    <table id="resultsTable" border="1" style="display: none; margin-top: 10px;">
+        <thead>
+            <tr>
+                <th>Ime Pjesme</th>
+                <th>Umjetnik</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="noResultsMessage" style="display: none; margin-top: 10px;">
+        Nema rezultata za vašu pretragu. Pokušajte s drugim terminom.
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
